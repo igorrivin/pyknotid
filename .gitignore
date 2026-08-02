@@ -1,4 +1,5 @@
 *.pyc
 *.so
 *.c
-*.db
+*.db*.egg-info/
+__pycache__/
